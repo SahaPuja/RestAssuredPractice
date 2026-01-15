@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "page": 1,
+  "pageSize": 2,
+  "totalResults": 5,
+  "orders": [
+    {
+      "orderId": "ORD1001",
+      "date": "2025-02-01",
+      "customer": {
+        "customerId": 501,
+        "name": "Alex",
+        "address": {
+          "street": "12 Park Ave",
+          "city": "Boston",
+          "zip": "02110"
+        }
+      },
+      "items": [
+        {
+          "productId": "P101",
+          "productName": "Laptop",
+          "price": 800,
+          "quantity": 1
+        },
+        {
+          "productId": "P205",
+          "productName": "Mouse",
+          "price": 20,
+          "quantity": 2
+        }
+      ],
+      "payment": {
+        "method": "Card",
+        "status": "Completed",
+        "amount": 840
+      }
+    }
+  ]
+}

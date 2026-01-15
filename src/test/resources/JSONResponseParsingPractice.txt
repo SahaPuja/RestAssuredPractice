@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "count": 2,
+  "students": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "age": 16,
+      "courses": ["Math", "Science"],
+      "address": {
+        "city": "New York",
+        "zip": "10001"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sam",
+      "age": 17,
+      "courses": ["English", "History"],
+      "address": {
+        "city": "Chicago",
+        "zip": "60601"
+      }
+    }
+  ]
+}

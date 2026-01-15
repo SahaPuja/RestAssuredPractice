@@ -1,0 +1,9 @@
+{
+      "name": "Bably",
+      "location": "Kolkata",
+      "phone": "123456",
+      "courses": [
+        "Javascript",
+        "GIT"
+      ]
+    }

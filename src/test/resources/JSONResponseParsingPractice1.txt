@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "appVersion": "3.2.1",
+  "users": [
+    {
+      "userId": 201,
+      "username": "alex99",
+      "roles": ["ADMIN", "EDITOR"],
+      "profile": {
+        "email": "alex@mail.com",
+        "active": true,
+        "preferences": {
+          "theme": "dark",
+          "notifications": true
+        }
+      },
+      "loginHistory": [
+        { "date": "2025-01-05", "ip": "192.168.1.10" },
+        { "date": "2025-01-07", "ip": "192.168.1.15" }
+      ]
+    },
+    {
+      "userId": 202,
+      "username": "sam_dev",
+      "roles": ["USER"],
+      "profile": {
+        "email": "sam@mail.com",
+        "active": false,
+        "preferences": {
+          "theme": "light",
+          "notifications": false
+        }
+      },
+      "loginHistory": []
+    }
+  ]
+}
